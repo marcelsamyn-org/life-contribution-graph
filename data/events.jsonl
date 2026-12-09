@@ -5537,3 +5537,7 @@
 {"id":"ig:18017311478765455","source":"ig_reel","date":"2026-12-06","durationSec":0,"url":"https://www.instagram.com/reel/DgnM6v5OdvM/"}
 {"id":"ig:story:18219174220363764","source":"ig_story","date":"2026-12-06","url":"https://www.instagram.com/stories/marcel.samyn/4046274258878056015"}
 {"id":"ig:story:17969638641240622","source":"ig_story","date":"2026-12-08","url":"https://www.instagram.com/stories/marcel.samyn/4047543212594409679"}
+{"id":"book:2991bfb3884a0479ff04cba3f3d08fd4bc2e9893","source":"book_commit","date":"2026-12-09","linesAdded":6638,"message":"Preserve the hardcover print build and approved paperback files (#16)"}
+{"id":"book:011f73d0c1cd4db0b44a331691ec97c19517b735","source":"book_commit","date":"2026-12-09","linesAdded":4,"message":"📚 docs(print): confirm the €49 hardcover price"}
+{"id":"book:ca830f9c6c8840f58f007b3029614a3e9b48d844","source":"book_commit","date":"2026-12-09","linesAdded":6637,"message":"✨ feat(print): preserve the hardcover build and paperback production files"}
+{"id":"code:marcelsamyn-org/book:2991bfb3884a0479ff04cba3f3d08fd4bc2e9893","source":"code_commit","date":"2026-12-09","repo":"marcelsamyn-org/book","message":"Preserve the hardcover print build and approved paperback files (#16)","url":"https://github.com/marcelsamyn-org/book/commit/2991bfb3884a0479ff04cba3f3d08fd4bc2e9893"}
