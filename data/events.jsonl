@@ -5541,3 +5541,6 @@
 {"id":"book:011f73d0c1cd4db0b44a331691ec97c19517b735","source":"book_commit","date":"2026-12-09","linesAdded":4,"message":"📚 docs(print): confirm the €49 hardcover price"}
 {"id":"book:ca830f9c6c8840f58f007b3029614a3e9b48d844","source":"book_commit","date":"2026-12-09","linesAdded":6637,"message":"✨ feat(print): preserve the hardcover build and paperback production files"}
 {"id":"code:marcelsamyn-org/book:2991bfb3884a0479ff04cba3f3d08fd4bc2e9893","source":"code_commit","date":"2026-12-09","repo":"marcelsamyn-org/book","message":"Preserve the hardcover print build and approved paperback files (#16)","url":"https://github.com/marcelsamyn-org/book/commit/2991bfb3884a0479ff04cba3f3d08fd4bc2e9893"}
+{"id":"book:4fe47feca98028831464f8dfc9acd268afd2fa1e","source":"book_commit","date":"2026-12-10","linesAdded":6,"message":"📚 docs(publishing): record the verified hardcover listing"}
+{"id":"book:d04e283f2cd935d97b5407dd165342c8a7460dbf","source":"book_commit","date":"2026-12-10","linesAdded":10,"message":"📚 docs(print): archive the assigned hardcover ISBN and printer files"}
+{"id":"book:b4a904977c2923d86d362fd1b95c4cbd5ef8be48","source":"book_commit","date":"2026-12-10","linesAdded":9,"message":"📚 docs(print): record the 2026 hardcover deposit number"}
