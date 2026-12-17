@@ -5562,3 +5562,5 @@
 {"id":"code:marcelsamyn/assistant-memory:ab3100fa6a47f3a3c18d0513c040b4bb198d1e4a","source":"code_commit","date":"2026-12-15","repo":"marcelsamyn/assistant-memory","message":"🐛 fix(ingestion): validate dates locally and retain cited email facts (#106)","url":"https://github.com/marcelsamyn/assistant-memory/commit/ab3100fa6a47f3a3c18d0513c040b4bb198d1e4a"}
 {"id":"ig:17982309459155763","source":"ig_reel","date":"2026-12-16","durationSec":0,"url":"https://www.instagram.com/reel/DhAcBn0tuA2/"}
 {"id":"ig:story:18023686487740516","source":"ig_story","date":"2026-12-16","url":"https://www.instagram.com/stories/marcel.samyn/4053370318734486158"}
+{"id":"ig:story:17924402109522202","source":"ig_story","date":"2026-12-16","url":"https://www.instagram.com/stories/marcel.samyn/4053686150999934196"}
+{"id":"ig:story:18048213359891331","source":"ig_story","date":"2026-12-16","url":"https://www.instagram.com/stories/marcel.samyn/4053680017853795042"}
